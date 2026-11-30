@@ -1,0 +1,65 @@
+client_group_id,group_name,product_code,in_current_pipeline,evidence,is_true_need
+CG001,Redfern Mobility,FX_HEDGE,True,27% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,True
+CG001,Redfern Mobility,LIQ_POOL,True,operates in 13 countries | intercompany flows are 13% of outbound | no cash pool,True
+CG002,Kestrel Chemicals,DCM_BOND,False,"bond of USD 1,236m matures 2027-03-30 | our Capital Markets wallet share is 5%",True
+CG002,Kestrel Chemicals,IRS,False,"USD 2,043m floating-rate term loan to 2031-07-15 | no interest rate swap",True
+CG002,Kestrel Chemicals,SCF,False,top named suppliers take 55% of supplier spend | no supply chain finance programme,False
+CG002,Kestrel Chemicals,TRADE_FIN,False,new subsidiary Kestrel Chemicals (Brazil) Manufacturing Ltda. | no trade finance line,False
+CG003,Yarrow Brands,DCM_BOND,False,"bond of USD 2,082m matures 2026-12-19 | our Capital Markets wallet share is 1%",True
+CG003,Yarrow Brands,FX_HEDGE,False,28% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,False
+CG003,Yarrow Brands,IRS,True,"USD 1,722m floating-rate term loan to 2031-12-27 | no interest rate swap",True
+CG004,Greyhaven Power,IRS,True,"USD 3,037m floating-rate term loan to 2029-02-11 | no interest rate swap",True
+CG004,Greyhaven Power,SCF,False,top named suppliers take 40% of supplier spend | no supply chain finance programme,True
+CG005,Zephyr Pharma,DCM_BOND,False,"bond of USD 1,009m matures 2027-02-04 | our Capital Markets wallet share is 0%",False
+CG005,Zephyr Pharma,FX_HEDGE,False,41% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,False
+CG005,Zephyr Pharma,MA_ADVISORY,False,Zephyr Pharma said to be exploring acquisition of Axton Power Limited,True
+CG005,Zephyr Pharma,SCF,False,top named suppliers take 39% of supplier spend | no supply chain finance programme,True
+CG006,Falconridge Engineering,DCM_BOND,True,bond of USD 675m matures 2026-09-20 | our Capital Markets wallet share is 2%,True
+CG006,Falconridge Engineering,LIQ_POOL,False,operates in 12 countries | intercompany flows are 12% of outbound | no cash pool,True
+CG006,Falconridge Engineering,MA_ADVISORY,False,"Falconridge Engineering said to be exploring acquisition of Redfern Home Products Co., Ltd.",False
+CG006,Falconridge Engineering,TRADE_FIN,False,"new subsidiary Falconridge Engineering (Vietnam) Manufacturing Co., Ltd. | no trade finance line",False
+CG008,Kingsmere Retail,IRS,True,"USD 2,398m floating-rate term loan to 2030-03-12 | no interest rate swap",True
+CG008,Kingsmere Retail,MA_ADVISORY,False,Kingsmere Retail said to be exploring acquisition of Verity Machinery S.A. de C.V.,False
+CG008,Kingsmere Retail,SCF,False,top named suppliers take 39% of supplier spend | no supply chain finance programme,True
+CG009,Lodestar Technologies,IRS,False,"USD 2,657m floating-rate term loan to 2029-02-16 | no interest rate swap",True
+CG009,Lodestar Technologies,LIQ_POOL,False,operates in 9 countries | intercompany flows are 14% of outbound | no cash pool,True
+CG009,Lodestar Technologies,MA_ADVISORY,False,Lodestar Technologies said to be exploring acquisition of Orrell Life Sciences B.V.,True
+CG009,Lodestar Technologies,TRADE_FIN,False,new subsidiary Lodestar Technologies (South Africa) Manufacturing (Pty) Ltd | no trade finance line,True
+CG010,Islay Foods,IRS,False,"USD 1,659m floating-rate term loan to 2031-12-03 | no interest rate swap",True
+CG010,Islay Foods,MA_ADVISORY,True,Islay Foods said to be exploring acquisition of Quillon Retail Inc.,True
+CG010,Islay Foods,TRADE_FIN,True,"new subsidiary Islay Foods (China) Manufacturing Co., Ltd. | no trade finance line",True
+CG011,Jadestone Resources,LIQ_POOL,True,operates in 8 countries | intercompany flows are 11% of outbound | no cash pool,True
+CG011,Jadestone Resources,TRADE_FIN,True,new subsidiary Jadestone Resources (Mexico) Manufacturing S.A. de C.V. | no trade finance line,True
+CG012,Saltire Automotive,DCM_BOND,True,"bond of USD 4,662m matures 2026-09-25 | our Capital Markets wallet share is 4%",True
+CG012,Saltire Automotive,FX_HEDGE,True,0% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,True
+CG012,Saltire Automotive,LIQ_POOL,False,operates in 12 countries | intercompany flows are 17% of outbound | no cash pool,True
+CG013,Upland Chemicals,FX_HEDGE,False,41% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,False
+CG013,Upland Chemicals,MA_ADVISORY,False,Upland Chemicals said to be exploring acquisition of Fairhaven Resources Inc.,False
+CG014,Fairhaven Consumer,DCM_BOND,True,"bond of USD 1,135m matures 2026-11-06 | our Capital Markets wallet share is 2%",True
+CG014,Fairhaven Consumer,MA_ADVISORY,True,Fairhaven Consumer said to be exploring acquisition of Upland Energy GmbH,True
+CG015,Axton Energy,DCM_BOND,False,"bond of USD 1,575m matures 2026-09-03 | our Capital Markets wallet share is 0%",True
+CG015,Axton Energy,FX_HEDGE,False,29% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,True
+CG015,Axton Energy,LIQ_POOL,False,operates in 12 countries | intercompany flows are 10% of outbound | no cash pool,True
+CG015,Axton Energy,TRADE_FIN,False,new subsidiary Axton Energy (India) Manufacturing Private Limited | no trade finance line,True
+CG016,Lodestar Medical,DCM_BOND,True,bond of USD 523m matures 2027-02-24 | our Capital Markets wallet share is 2%,True
+CG016,Lodestar Medical,FX_HEDGE,False,46% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,True
+CG017,Fennmoor Engineering,IRS,True,USD 600m floating-rate term loan to 2031-03-01 | no interest rate swap,True
+CG017,Fennmoor Engineering,SCF,False,top named suppliers take 39% of supplier spend | no supply chain finance programme,True
+CG017,Fennmoor Engineering,TRADE_FIN,False,new subsidiary Fennmoor Engineering (United Arab Emirates) Manufacturing LLC | no trade finance line,False
+CG018,Brightwater Freight,MA_ADVISORY,False,Brightwater Freight said to be exploring acquisition of Lumen Automotive S.A. de C.V.,True
+CG018,Brightwater Freight,SCF,True,top named suppliers take 41% of supplier spend | no supply chain finance programme,True
+CG019,Sablewood Commerce,DCM_BOND,True,bond of USD 624m matures 2027-05-09 | our Capital Markets wallet share is 5%,True
+CG019,Sablewood Commerce,IRS,False,USD 600m floating-rate term loan to 2031-06-27 | no interest rate swap,False
+CG019,Sablewood Commerce,MA_ADVISORY,False,Sablewood Commerce said to be exploring acquisition of Dunmore Medical (Pty) Ltd,True
+CG020,Ironbridge Systems,DCM_BOND,False,bond of USD 454m matures 2026-10-05 | our Capital Markets wallet share is 3%,True
+CG020,Ironbridge Systems,TRADE_FIN,False,"new subsidiary Ironbridge Systems (China) Manufacturing Co., Ltd. | no trade finance line",False
+CG021,Glenmore Nutrition,MA_ADVISORY,False,Glenmore Nutrition said to be exploring acquisition of Axton Retail (Pty) Ltd,False
+CG021,Glenmore Nutrition,SCF,False,top named suppliers take 13% of supplier spend | no supply chain finance programme,True
+CG022,Wrenfield Mining,FX_HEDGE,True,45% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,True
+CG022,Wrenfield Mining,SCF,False,top named suppliers take 39% of supplier spend | no supply chain finance programme,False
+CG023,Yarrow Automotive,FX_HEDGE,False,30% of outbound payments are in a non-functional currency | no FX hedging held anywhere in the group,False
+CG023,Yarrow Automotive,SCF,False,top named suppliers take 13% of supplier spend | no supply chain finance programme,True
+CG024,Pemberton Chemicals,DCM_BOND,False,bond of USD 468m matures 2027-04-03 | our Capital Markets wallet share is 0%,True
+CG024,Pemberton Chemicals,TRADE_FIN,True,new subsidiary Pemberton Chemicals (India) Manufacturing Private Limited | no trade finance line,True
+CG025,Axton Brands,MA_ADVISORY,True,Axton Brands said to be exploring acquisition of Quarry Systems Inc.,True
+CG025,Axton Brands,SCF,True,top named suppliers take 40% of supplier spend | no supply chain finance programme,True

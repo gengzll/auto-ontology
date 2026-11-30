@@ -1,0 +1,1501 @@
+{
+  "as_of_date": "2026-06-30",
+  "experiment_2_event_to_opportunity": {
+    "description": "Historical corporate events (2024-2025) and which GB/TB/Markets products were actually transacted by the client (with us or a competitor) within 9 months. A predictor may only use data dated on or before event_date.",
+    "outcome_window_days": 270,
+    "events": [
+      {
+        "event_id": "EV00042",
+        "client_group_id": "CG006",
+        "event_type": "CREDIT_RATING_DOWNGRADE",
+        "event_date": "2024-03-05",
+        "headline": "Rating agency downgrades Falconridge Engineering by one notch",
+        "playbook_products": [
+          "RCF",
+          "SYND_LOAN",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "SYND_LOAN"
+        ]
+      },
+      {
+        "event_id": "EV00043",
+        "client_group_id": "CG013",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2024-12-27",
+        "headline": "Upland Chemicals agrees to acquire Valemont Mobility S.A. de C.V.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00044",
+        "client_group_id": "CG004",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-10-02",
+        "headline": "Greyhaven Power to sell non-core division to Lodestar Consumer Ltda.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": []
+      },
+      {
+        "event_id": "EV00045",
+        "client_group_id": "CG003",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2025-12-12",
+        "headline": "Yarrow Brands flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": [
+          "DCM_BOND",
+          "IRS"
+        ]
+      },
+      {
+        "event_id": "EV00046",
+        "client_group_id": "CG003",
+        "event_type": "CFO_CHANGE",
+        "event_date": "2025-05-15",
+        "headline": "Yarrow Brands appoints new Chief Financial Officer",
+        "playbook_products": [],
+        "materialised_products": []
+      },
+      {
+        "event_id": "EV00047",
+        "client_group_id": "CG006",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2025-04-11",
+        "headline": "Falconridge Engineering announces entry into United Arab Emirates",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00048",
+        "client_group_id": "CG011",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2024-04-30",
+        "headline": "Jadestone Resources announces entry into United Arab Emirates",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00049",
+        "client_group_id": "CG013",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2025-08-08",
+        "headline": "Upland Chemicals agrees to acquire Ulverton Energy LLC",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00050",
+        "client_group_id": "CG029",
+        "event_type": "CAPEX_PROGRAM",
+        "event_date": "2025-02-09",
+        "headline": "Brennock Freight unveils multi-year capacity expansion programme",
+        "playbook_products": [
+          "SYND_LOAN",
+          "TRADE_FIN",
+          "COMMOD_HEDGE",
+          "IRS"
+        ],
+        "materialised_products": [
+          "COMMOD_HEDGE",
+          "SYND_LOAN"
+        ]
+      },
+      {
+        "event_id": "EV00051",
+        "client_group_id": "CG004",
+        "event_type": "SUBSIDIARY_IPO_PLANNED",
+        "event_date": "2025-08-15",
+        "headline": "Greyhaven Power considering IPO of Greyhaven Power (Mexico) S.A. de C.V.",
+        "playbook_products": [
+          "ECM",
+          "MA_ADVISORY"
+        ],
+        "materialised_products": [
+          "ECM"
+        ]
+      },
+      {
+        "event_id": "EV00052",
+        "client_group_id": "CG011",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-05-12",
+        "headline": "Jadestone Resources to sell non-core division to Whitlock Chemicals LLC",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00053",
+        "client_group_id": "CG001",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2025-03-31",
+        "headline": "Redfern Mobility flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": [
+          "DCM_BOND"
+        ]
+      },
+      {
+        "event_id": "EV00054",
+        "client_group_id": "CG003",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2024-10-10",
+        "headline": "Yarrow Brands announces entry into Brazil",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "FX_HEDGE"
+        ]
+      },
+      {
+        "event_id": "EV00055",
+        "client_group_id": "CG018",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2024-08-28",
+        "headline": "Brightwater Freight flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": [
+          "IRS"
+        ]
+      },
+      {
+        "event_id": "EV00056",
+        "client_group_id": "CG014",
+        "event_type": "DIVESTITURE",
+        "event_date": "2025-04-11",
+        "headline": "Fairhaven Consumer to sell non-core division to Ulverton Consumer Sp. z o.o.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "LIQ_POOL",
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00057",
+        "client_group_id": "CG024",
+        "event_type": "SUBSIDIARY_IPO_PLANNED",
+        "event_date": "2025-06-30",
+        "headline": "Pemberton Chemicals considering IPO of Pemberton Chemicals (India) Manufacturing Private Limited",
+        "playbook_products": [
+          "ECM",
+          "MA_ADVISORY"
+        ],
+        "materialised_products": []
+      },
+      {
+        "event_id": "EV00058",
+        "client_group_id": "CG029",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2024-08-02",
+        "headline": "Brennock Freight agrees to acquire Penrose Logistics Co., Ltd.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00059",
+        "client_group_id": "CG017",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2024-09-20",
+        "headline": "Fennmoor Engineering flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": [
+          "DCM_BOND",
+          "IRS"
+        ]
+      },
+      {
+        "event_id": "EV00060",
+        "client_group_id": "CG020",
+        "event_type": "SUBSIDIARY_IPO_PLANNED",
+        "event_date": "2025-01-20",
+        "headline": "Ironbridge Systems considering IPO of Ironbridge Systems (India) Private Limited",
+        "playbook_products": [
+          "ECM",
+          "MA_ADVISORY"
+        ],
+        "materialised_products": [
+          "ECM"
+        ]
+      },
+      {
+        "event_id": "EV00061",
+        "client_group_id": "CG012",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-05-19",
+        "headline": "Saltire Automotive to sell non-core division to Saltire Metals Co., Ltd.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "DCM_BOND",
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00062",
+        "client_group_id": "CG009",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2024-06-02",
+        "headline": "Lodestar Technologies agrees to acquire Ulverton Energy LLC",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00063",
+        "client_group_id": "CG006",
+        "event_type": "CREDIT_RATING_DOWNGRADE",
+        "event_date": "2024-12-04",
+        "headline": "Rating agency downgrades Falconridge Engineering by one notch",
+        "playbook_products": [
+          "RCF",
+          "SYND_LOAN",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "RCF"
+        ]
+      },
+      {
+        "event_id": "EV00064",
+        "client_group_id": "CG015",
+        "event_type": "SUBSIDIARY_IPO_PLANNED",
+        "event_date": "2024-02-08",
+        "headline": "Axton Energy considering IPO of Kestrel Renewables (Pty) Ltd",
+        "playbook_products": [
+          "ECM",
+          "MA_ADVISORY"
+        ],
+        "materialised_products": [
+          "ECM"
+        ]
+      },
+      {
+        "event_id": "EV00065",
+        "client_group_id": "CG030",
+        "event_type": "CREDIT_RATING_DOWNGRADE",
+        "event_date": "2025-06-15",
+        "headline": "Rating agency downgrades Quarry Commerce by one notch",
+        "playbook_products": [
+          "RCF",
+          "SYND_LOAN",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "RCF"
+        ]
+      },
+      {
+        "event_id": "EV00066",
+        "client_group_id": "CG025",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2024-11-25",
+        "headline": "Axton Brands flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": []
+      },
+      {
+        "event_id": "EV00067",
+        "client_group_id": "CG017",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2025-08-26",
+        "headline": "Fennmoor Engineering agrees to acquire Axton Power Limited",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "ACQ_FIN",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00068",
+        "client_group_id": "CG015",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2025-08-19",
+        "headline": "Axton Energy announces entry into Vietnam",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "FX_HEDGE",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00069",
+        "client_group_id": "CG017",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2025-09-01",
+        "headline": "Fennmoor Engineering agrees to acquire Cobalt Mobility Limited",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00070",
+        "client_group_id": "CG016",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-04-18",
+        "headline": "Lodestar Medical to sell non-core division to Quillon Retail Inc.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00071",
+        "client_group_id": "CG016",
+        "event_type": "CAPEX_PROGRAM",
+        "event_date": "2024-05-21",
+        "headline": "Lodestar Medical unveils multi-year capacity expansion programme",
+        "playbook_products": [
+          "SYND_LOAN",
+          "TRADE_FIN",
+          "COMMOD_HEDGE",
+          "IRS"
+        ],
+        "materialised_products": [
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00072",
+        "client_group_id": "CG027",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-08-18",
+        "headline": "Estuary Pharma to sell non-core division to Pemberton Mining Pty Ltd",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "LIQ_POOL",
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00073",
+        "client_group_id": "CG005",
+        "event_type": "ACQUISITION_ANNOUNCED",
+        "event_date": "2024-05-29",
+        "headline": "Zephyr Pharma agrees to acquire Ulverton Consumer Sp. z o.o.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "ACQ_FIN",
+          "FX_HEDGE",
+          "CASH_MGMT",
+          "TRADE_FIN"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE",
+          "MA_ADVISORY",
+          "TRADE_FIN"
+        ]
+      },
+      {
+        "event_id": "EV00074",
+        "client_group_id": "CG022",
+        "event_type": "SUBSIDIARY_IPO_PLANNED",
+        "event_date": "2024-12-16",
+        "headline": "Wrenfield Mining considering IPO of Wrenfield Mining (South Africa) (Pty) Ltd",
+        "playbook_products": [
+          "ECM",
+          "MA_ADVISORY"
+        ],
+        "materialised_products": []
+      },
+      {
+        "event_id": "EV00075",
+        "client_group_id": "CG009",
+        "event_type": "CAPEX_PROGRAM",
+        "event_date": "2024-08-11",
+        "headline": "Lodestar Technologies unveils multi-year capacity expansion programme",
+        "playbook_products": [
+          "SYND_LOAN",
+          "TRADE_FIN",
+          "COMMOD_HEDGE",
+          "IRS"
+        ],
+        "materialised_products": [
+          "IRS",
+          "SYND_LOAN"
+        ]
+      },
+      {
+        "event_id": "EV00076",
+        "client_group_id": "CG002",
+        "event_type": "DIVESTITURE",
+        "event_date": "2024-01-31",
+        "headline": "Kestrel Chemicals to sell non-core division to Everhart Technologies Ltda.",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00077",
+        "client_group_id": "CG010",
+        "event_type": "CREDIT_RATING_DOWNGRADE",
+        "event_date": "2025-04-07",
+        "headline": "Rating agency downgrades Islay Foods by one notch",
+        "playbook_products": [
+          "RCF",
+          "SYND_LOAN",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "DCM_BOND",
+          "RCF",
+          "SYND_LOAN"
+        ]
+      },
+      {
+        "event_id": "EV00078",
+        "client_group_id": "CG011",
+        "event_type": "DIVESTITURE",
+        "event_date": "2025-03-25",
+        "headline": "Jadestone Resources to sell non-core division to Tidewater Retail LLC",
+        "playbook_products": [
+          "MA_ADVISORY",
+          "LIQ_POOL",
+          "DCM_BOND"
+        ],
+        "materialised_products": [
+          "DCM_BOND",
+          "LIQ_POOL",
+          "MA_ADVISORY"
+        ]
+      },
+      {
+        "event_id": "EV00079",
+        "client_group_id": "CG009",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2024-03-09",
+        "headline": "Lodestar Technologies announces entry into Mexico",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE"
+        ]
+      },
+      {
+        "event_id": "EV00080",
+        "client_group_id": "CG006",
+        "event_type": "BOND_MATURITY_ANNOUNCED",
+        "event_date": "2024-01-17",
+        "headline": "Falconridge Engineering flags refinancing of bond maturing next year",
+        "playbook_products": [
+          "DCM_BOND",
+          "SYND_LOAN",
+          "IRS"
+        ],
+        "materialised_products": [
+          "SYND_LOAN"
+        ]
+      },
+      {
+        "event_id": "EV00081",
+        "client_group_id": "CG030",
+        "event_type": "NEW_MARKET_ENTRY",
+        "event_date": "2024-03-01",
+        "headline": "Quarry Commerce announces entry into Vietnam",
+        "playbook_products": [
+          "CASH_MGMT",
+          "TRADE_FIN",
+          "FX_HEDGE",
+          "PAYABLES"
+        ],
+        "materialised_products": [
+          "CASH_MGMT",
+          "FX_HEDGE",
+          "TRADE_FIN"
+        ]
+      }
+    ]
+  },
+  "experiment_3_relationship_intelligence": {
+    "description": "Planted multi-hop connections between complex client groups and other companies.",
+    "complex_client_groups": [
+      "CG001",
+      "CG002",
+      "CG003",
+      "CG004",
+      "CG005",
+      "CG006",
+      "CG007",
+      "CG008",
+      "CG009",
+      "CG010",
+      "CG011",
+      "CG012",
+      "CG013",
+      "CG014",
+      "CG015"
+    ],
+    "connections": [
+      {
+        "client_group_id": "CG001",
+        "client_group_name": "Redfern Mobility",
+        "company_entity_id": "LE00290",
+        "company_name": "Lodestar Consumer Ltda.",
+        "connection_type": "supplier",
+        "via": [
+          "LE00005"
+        ],
+        "via_names": [
+          "Ironbridge Motors GmbH"
+        ],
+        "summary": "Ironbridge Motors GmbH (a subsidiary of Redfern Mobility) pays Lodestar Consumer Ltda. as a major supplier"
+      },
+      {
+        "client_group_id": "CG002",
+        "client_group_name": "Kestrel Chemicals",
+        "company_entity_id": "LE00324",
+        "company_name": "Elmstead Retail LLC",
+        "connection_type": "former_executive",
+        "via": [
+          "LE00028",
+          "CT00275"
+        ],
+        "via_names": [
+          "Emberly Chemicals S.A. de C.V.",
+          "Victor Umarov"
+        ],
+        "summary": "Victor Umarov was CFO of Emberly Chemicals S.A. de C.V. (Kestrel Chemicals group) until 2024 and is now CFO of Elmstead Retail LLC"
+      },
+      {
+        "client_group_id": "CG003",
+        "client_group_name": "Yarrow Brands",
+        "company_entity_id": "LE00271",
+        "company_name": "Lumen Metals Co., Ltd.",
+        "connection_type": "board_interlock",
+        "via": [
+          "CT00276"
+        ],
+        "via_names": [
+          "Hiroshi Yamamoto"
+        ],
+        "summary": "Hiroshi Yamamoto sits on the boards of Yarrow Brands AG and Lumen Metals Co., Ltd."
+      },
+      {
+        "client_group_id": "CG004",
+        "client_group_name": "Greyhaven Power",
+        "company_entity_id": "LE00306",
+        "company_name": "Kestrel Energy K.K.",
+        "connection_type": "joint_venture",
+        "via": [
+          "LE00062",
+          "LE00362"
+        ],
+        "via_names": [
+          "Greyhaven Power (Japan) K.K.",
+          "Greyhaven Power-Kestrel Joint Venture K.K."
+        ],
+        "summary": "Greyhaven Power (Japan) K.K. and Kestrel Energy K.K. each own 50% of Greyhaven Power-Kestrel Joint Venture K.K."
+      },
+      {
+        "client_group_id": "CG005",
+        "client_group_name": "Zephyr Pharma",
+        "company_entity_id": "LE00332",
+        "company_name": "Wrenfield Shipping Ltda.",
+        "connection_type": "deal_counterparty",
+        "via": [
+          "DL00140"
+        ],
+        "via_names": [
+          "Zephyr Pharma - minority stake in Wrenfield Shipping Ltda.",
+          "20%"
+        ],
+        "summary": "We advised Zephyr Pharma on buying a 20% stake in Wrenfield Shipping Ltda. in 2023"
+      },
+      {
+        "client_group_id": "CG006",
+        "client_group_name": "Falconridge Engineering",
+        "company_entity_id": "LE00318",
+        "company_name": "Foxley Agri SAS",
+        "connection_type": "supplier",
+        "via": [
+          "LE00102"
+        ],
+        "via_names": [
+          "Newhaven Industries Co., Ltd."
+        ],
+        "summary": "Newhaven Industries Co., Ltd. (a subsidiary of Falconridge Engineering) pays Foxley Agri SAS as a major supplier"
+      },
+      {
+        "client_group_id": "CG007",
+        "client_group_name": "Cobalt Freight",
+        "company_entity_id": "LE00325",
+        "company_name": "Yarrow Motors Private Limited",
+        "connection_type": "former_executive",
+        "via": [
+          "LE00115",
+          "CT00277"
+        ],
+        "via_names": [
+          "Cobalt Freight (Australia) Pty Ltd",
+          "Dmitri Lindqvist"
+        ],
+        "summary": "Dmitri Lindqvist was CFO of Cobalt Freight (Australia) Pty Ltd (Cobalt Freight group) until 2024 and is now CFO of Yarrow Motors Private Limited"
+      },
+      {
+        "client_group_id": "CG008",
+        "client_group_name": "Kingsmere Retail",
+        "company_entity_id": "LE00281",
+        "company_name": "Saltire Nutrition Limited",
+        "connection_type": "board_interlock",
+        "via": [
+          "CT00278"
+        ],
+        "via_names": [
+          "Noor Fischer"
+        ],
+        "summary": "Noor Fischer sits on the boards of Kingsmere Retail Limited and Saltire Nutrition Limited"
+      },
+      {
+        "client_group_id": "CG009",
+        "client_group_name": "Lodestar Technologies",
+        "company_entity_id": "LE00288",
+        "company_name": "Verity Machinery S.A. de C.V.",
+        "connection_type": "joint_venture",
+        "via": [
+          "LE00143",
+          "LE00363"
+        ],
+        "via_names": [
+          "Penrose Electronics Co., Ltd.",
+          "Lodestar Technologies-Verity Joint Venture Co., Ltd."
+        ],
+        "summary": "Penrose Electronics Co., Ltd. and Verity Machinery S.A. de C.V. each own 50% of Lodestar Technologies-Verity Joint Venture Co., Ltd."
+      },
+      {
+        "client_group_id": "CG010",
+        "client_group_name": "Islay Foods",
+        "company_entity_id": "LE00296",
+        "company_name": "Emberly Agri Co., Ltd.",
+        "connection_type": "deal_counterparty",
+        "via": [
+          "DL00141"
+        ],
+        "via_names": [
+          "Islay Foods - minority stake in Emberly Agri Co., Ltd.",
+          "20%"
+        ],
+        "summary": "We advised Islay Foods on buying a 20% stake in Emberly Agri Co., Ltd. in 2023"
+      },
+      {
+        "client_group_id": "CG011",
+        "client_group_name": "Jadestone Resources",
+        "company_entity_id": "LE00323",
+        "company_name": "Orrell Life Sciences B.V.",
+        "connection_type": "supplier",
+        "via": [
+          "LE00171"
+        ],
+        "via_names": [
+          "Castellan Metals Inc."
+        ],
+        "summary": "Castellan Metals Inc. (a subsidiary of Jadestone Resources) pays Orrell Life Sciences B.V. as a major supplier"
+      },
+      {
+        "client_group_id": "CG012",
+        "client_group_name": "Saltire Automotive",
+        "company_entity_id": "LE00328",
+        "company_name": "Emberly Life Sciences K.K.",
+        "connection_type": "former_executive",
+        "via": [
+          "LE00182",
+          "CT00279"
+        ],
+        "via_names": [
+          "Saltire Automotive (Mexico) S.A. de C.V.",
+          "Amelia Engel"
+        ],
+        "summary": "Amelia Engel was CFO of Saltire Automotive (Mexico) S.A. de C.V. (Saltire Automotive group) until 2024 and is now CFO of Emberly Life Sciences K.K."
+      },
+      {
+        "client_group_id": "CG013",
+        "client_group_name": "Upland Chemicals",
+        "company_entity_id": "LE00308",
+        "company_name": "Islay Freight Ltd",
+        "connection_type": "board_interlock",
+        "via": [
+          "CT00280"
+        ],
+        "via_names": [
+          "Oscar Okafor"
+        ],
+        "summary": "Oscar Okafor sits on the boards of Upland Chemicals AG and Islay Freight Ltd"
+      },
+      {
+        "client_group_id": "CG014",
+        "client_group_name": "Fairhaven Consumer",
+        "company_entity_id": "LE00300",
+        "company_name": "Penrose Logistics Co., Ltd.",
+        "connection_type": "joint_venture",
+        "via": [
+          "LE00216",
+          "LE00364"
+        ],
+        "via_names": [
+          "Driftwood Home Products Pte. Ltd.",
+          "Fairhaven Consumer-Penrose Joint Venture Pte. Ltd."
+        ],
+        "summary": "Driftwood Home Products Pte. Ltd. and Penrose Logistics Co., Ltd. each own 50% of Fairhaven Consumer-Penrose Joint Venture Pte. Ltd."
+      },
+      {
+        "client_group_id": "CG015",
+        "client_group_name": "Axton Energy",
+        "company_entity_id": "LE00276",
+        "company_name": "Vantor Medical Ltda.",
+        "connection_type": "deal_counterparty",
+        "via": [
+          "DL00142"
+        ],
+        "via_names": [
+          "Axton Energy - minority stake in Vantor Medical Ltda.",
+          "20%"
+        ],
+        "summary": "We advised Axton Energy on buying a 20% stake in Vantor Medical Ltda. in 2023"
+      }
+    ]
+  },
+  "experiment_1_cross_sell": {
+    "description": "True next-best-action needs per focus client group. 'need' has structured signals across silos, 'hidden_need' only shows in call-report text, 'latent' has no observable signal (no method should find it).",
+    "focus_client_groups": [
+      "CG001",
+      "CG002",
+      "CG003",
+      "CG004",
+      "CG005",
+      "CG006",
+      "CG007",
+      "CG008",
+      "CG009",
+      "CG010",
+      "CG011",
+      "CG012",
+      "CG013",
+      "CG014",
+      "CG015",
+      "CG016",
+      "CG017",
+      "CG018",
+      "CG019",
+      "CG020",
+      "CG021",
+      "CG022",
+      "CG023",
+      "CG024",
+      "CG025"
+    ],
+    "true_needs": [
+      {
+        "client_group_id": "CG001",
+        "group_name": "Redfern Mobility",
+        "product_code": "FX_HEDGE",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG001",
+        "group_name": "Redfern Mobility",
+        "product_code": "SCF",
+        "state": "latent"
+      },
+      {
+        "client_group_id": "CG001",
+        "group_name": "Redfern Mobility",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG002",
+        "group_name": "Kestrel Chemicals",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG002",
+        "group_name": "Kestrel Chemicals",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG003",
+        "group_name": "Yarrow Brands",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG003",
+        "group_name": "Yarrow Brands",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG004",
+        "group_name": "Greyhaven Power",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG004",
+        "group_name": "Greyhaven Power",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG005",
+        "group_name": "Zephyr Pharma",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG005",
+        "group_name": "Zephyr Pharma",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG006",
+        "group_name": "Falconridge Engineering",
+        "product_code": "SCF",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG006",
+        "group_name": "Falconridge Engineering",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG006",
+        "group_name": "Falconridge Engineering",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG007",
+        "group_name": "Cobalt Freight",
+        "product_code": "DCM_BOND",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG008",
+        "group_name": "Kingsmere Retail",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG008",
+        "group_name": "Kingsmere Retail",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG009",
+        "group_name": "Lodestar Technologies",
+        "product_code": "FX_HEDGE",
+        "state": "latent"
+      },
+      {
+        "client_group_id": "CG009",
+        "group_name": "Lodestar Technologies",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG009",
+        "group_name": "Lodestar Technologies",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG009",
+        "group_name": "Lodestar Technologies",
+        "product_code": "TRADE_FIN",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG009",
+        "group_name": "Lodestar Technologies",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG010",
+        "group_name": "Islay Foods",
+        "product_code": "FX_HEDGE",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG010",
+        "group_name": "Islay Foods",
+        "product_code": "DCM_BOND",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG010",
+        "group_name": "Islay Foods",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG010",
+        "group_name": "Islay Foods",
+        "product_code": "TRADE_FIN",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG010",
+        "group_name": "Islay Foods",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG011",
+        "group_name": "Jadestone Resources",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG011",
+        "group_name": "Jadestone Resources",
+        "product_code": "TRADE_FIN",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG012",
+        "group_name": "Saltire Automotive",
+        "product_code": "FX_HEDGE",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG012",
+        "group_name": "Saltire Automotive",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG012",
+        "group_name": "Saltire Automotive",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG014",
+        "group_name": "Fairhaven Consumer",
+        "product_code": "FX_HEDGE",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG014",
+        "group_name": "Fairhaven Consumer",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG014",
+        "group_name": "Fairhaven Consumer",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG015",
+        "group_name": "Axton Energy",
+        "product_code": "FX_HEDGE",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG015",
+        "group_name": "Axton Energy",
+        "product_code": "SCF",
+        "state": "latent"
+      },
+      {
+        "client_group_id": "CG015",
+        "group_name": "Axton Energy",
+        "product_code": "LIQ_POOL",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG015",
+        "group_name": "Axton Energy",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG015",
+        "group_name": "Axton Energy",
+        "product_code": "TRADE_FIN",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG016",
+        "group_name": "Lodestar Medical",
+        "product_code": "FX_HEDGE",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG016",
+        "group_name": "Lodestar Medical",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG017",
+        "group_name": "Fennmoor Engineering",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG017",
+        "group_name": "Fennmoor Engineering",
+        "product_code": "MA_ADVISORY",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG017",
+        "group_name": "Fennmoor Engineering",
+        "product_code": "IRS",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG018",
+        "group_name": "Brightwater Freight",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG018",
+        "group_name": "Brightwater Freight",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG019",
+        "group_name": "Sablewood Commerce",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG019",
+        "group_name": "Sablewood Commerce",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG020",
+        "group_name": "Ironbridge Systems",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG021",
+        "group_name": "Glenmore Nutrition",
+        "product_code": "SCF",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG022",
+        "group_name": "Wrenfield Mining",
+        "product_code": "FX_HEDGE",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG023",
+        "group_name": "Yarrow Automotive",
+        "product_code": "SCF",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG023",
+        "group_name": "Yarrow Automotive",
+        "product_code": "MA_ADVISORY",
+        "state": "hidden_need"
+      },
+      {
+        "client_group_id": "CG024",
+        "group_name": "Pemberton Chemicals",
+        "product_code": "DCM_BOND",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG024",
+        "group_name": "Pemberton Chemicals",
+        "product_code": "TRADE_FIN",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG025",
+        "group_name": "Axton Brands",
+        "product_code": "SCF",
+        "state": "need"
+      },
+      {
+        "client_group_id": "CG025",
+        "group_name": "Axton Brands",
+        "product_code": "MA_ADVISORY",
+        "state": "need"
+      }
+    ],
+    "all_states": {
+      "CG001": {
+        "FX_HEDGE": "need",
+        "SCF": "latent",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "decoy_sub",
+        "IRS": "none"
+      },
+      "CG002": {
+        "FX_HEDGE": "none",
+        "SCF": "decoy_text",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "decoy_struct",
+        "IRS": "need"
+      },
+      "CG003": {
+        "FX_HEDGE": "decoy_struct",
+        "SCF": "none",
+        "LIQ_POOL": "decoy_sub",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "held",
+        "IRS": "need"
+      },
+      "CG004": {
+        "FX_HEDGE": "decoy_sub",
+        "SCF": "need",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "held",
+        "IRS": "need"
+      },
+      "CG005": {
+        "FX_HEDGE": "decoy_text",
+        "SCF": "need",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "decoy_text",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "none",
+        "IRS": "held"
+      },
+      "CG006": {
+        "FX_HEDGE": "held",
+        "SCF": "hidden_need",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "decoy_text",
+        "TRADE_FIN": "decoy_struct",
+        "IRS": "none"
+      },
+      "CG007": {
+        "FX_HEDGE": "decoy_sub",
+        "SCF": "held",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "hidden_need",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "none",
+        "IRS": "held"
+      },
+      "CG008": {
+        "FX_HEDGE": "decoy_sub",
+        "SCF": "need",
+        "LIQ_POOL": "decoy_sub",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "decoy_text",
+        "TRADE_FIN": "none",
+        "IRS": "need"
+      },
+      "CG009": {
+        "FX_HEDGE": "latent",
+        "SCF": "none",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "need",
+        "IRS": "need"
+      },
+      "CG010": {
+        "FX_HEDGE": "hidden_need",
+        "SCF": "held",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "hidden_need",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "need",
+        "IRS": "need"
+      },
+      "CG011": {
+        "FX_HEDGE": "held",
+        "SCF": "held",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "need",
+        "IRS": "held"
+      },
+      "CG012": {
+        "FX_HEDGE": "hidden_need",
+        "SCF": "held",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "decoy_sub",
+        "IRS": "held"
+      },
+      "CG013": {
+        "FX_HEDGE": "decoy_struct",
+        "SCF": "held",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "decoy_text",
+        "MA_ADVISORY": "decoy_text",
+        "TRADE_FIN": "none",
+        "IRS": "none"
+      },
+      "CG014": {
+        "FX_HEDGE": "hidden_need",
+        "SCF": "none",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "held",
+        "IRS": "held"
+      },
+      "CG015": {
+        "FX_HEDGE": "need",
+        "SCF": "latent",
+        "LIQ_POOL": "need",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "need",
+        "IRS": "decoy_sub"
+      },
+      "CG016": {
+        "FX_HEDGE": "need",
+        "SCF": "held",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "none",
+        "IRS": "held"
+      },
+      "CG017": {
+        "FX_HEDGE": "decoy_text",
+        "SCF": "need",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "hidden_need",
+        "TRADE_FIN": "decoy_struct",
+        "IRS": "need"
+      },
+      "CG018": {
+        "FX_HEDGE": "decoy_sub",
+        "SCF": "need",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "held",
+        "IRS": "none"
+      },
+      "CG019": {
+        "FX_HEDGE": "held",
+        "SCF": "none",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "none",
+        "IRS": "decoy_struct"
+      },
+      "CG020": {
+        "FX_HEDGE": "held",
+        "SCF": "none",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "decoy_struct",
+        "IRS": "held"
+      },
+      "CG021": {
+        "FX_HEDGE": "held",
+        "SCF": "hidden_need",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "decoy_text",
+        "TRADE_FIN": "held",
+        "IRS": "held"
+      },
+      "CG022": {
+        "FX_HEDGE": "need",
+        "SCF": "decoy_struct",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "held",
+        "TRADE_FIN": "held",
+        "IRS": "held"
+      },
+      "CG023": {
+        "FX_HEDGE": "decoy_struct",
+        "SCF": "hidden_need",
+        "LIQ_POOL": "held",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "hidden_need",
+        "TRADE_FIN": "held",
+        "IRS": "none"
+      },
+      "CG024": {
+        "FX_HEDGE": "held",
+        "SCF": "decoy_text",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "need",
+        "MA_ADVISORY": "none",
+        "TRADE_FIN": "need",
+        "IRS": "none"
+      },
+      "CG025": {
+        "FX_HEDGE": "decoy_sub",
+        "SCF": "need",
+        "LIQ_POOL": "none",
+        "DCM_BOND": "none",
+        "MA_ADVISORY": "need",
+        "TRADE_FIN": "decoy_sub",
+        "IRS": "none"
+      }
+    }
+  }
+}

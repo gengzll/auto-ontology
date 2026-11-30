@@ -1,0 +1,220 @@
+[
+  {
+    "id": "Q01",
+    "question": "Find the latest call report for Redfern Mobility.",
+    "table_row": "Find the latest call report",
+    "best_technology": "Search / vector RAG",
+    "experiment": null,
+    "answer_type": "row",
+    "gold_sql": "SELECT cr.meeting_date, cr.subject, cr.notes FROM crm.call_report cr JOIN crm.client_group g ON g.client_group_id = cr.client_group_id WHERE g.group_name = 'Redfern Mobility' ORDER BY cr.meeting_date DESC LIMIT 1",
+    "check": {
+      "contains_any_column": "meeting_date"
+    }
+  },
+  {
+    "id": "Q02",
+    "question": "Summarise this credit paper.",
+    "table_row": "Summarise this credit paper",
+    "best_technology": "LLM + RAG",
+    "experiment": null,
+    "answer_type": "out_of_scope",
+    "gold_sql": null,
+    "check": {
+      "note": "No credit papers in the structured data on purpose: this belongs to document RAG. Auto-Ontology should say it cannot answer from the data."
+    }
+  },
+  {
+    "id": "Q03",
+    "question": "What was Glenmore Nutrition's revenue in fiscal year 2025?",
+    "table_row": "What's Client X's revenue?",
+    "best_technology": "SQL / semantic layer",
+    "experiment": null,
+    "answer_type": "scalar",
+    "gold_sql": "SELECT f.revenue_usd FROM wallet.client_financials f JOIN crm.client_group g ON g.ultimate_parent_entity_id = f.legal_entity_id WHERE g.group_name = 'Glenmore Nutrition' AND f.fiscal_year = 2025",
+    "check": {
+      "column": "revenue_usd",
+      "tolerance_pct": 1
+    }
+  },
+  {
+    "id": "Q04",
+    "question": "What products does Redfern Mobility have with us, across all of its legal entities including indirect subsidiaries?",
+    "table_row": "What products does Client X have?",
+    "best_technology": "SQL / graph",
+    "experiment": 3,
+    "answer_type": "set",
+    "gold_sql": "SELECT DISTINCT ph.product_code FROM analytics.group_entity_hierarchy h JOIN crm.client_group g ON g.client_group_id = h.client_group_id JOIN products.product_holding ph ON ph.legal_entity_id = h.legal_entity_id WHERE g.group_name = 'Redfern Mobility' AND ph.end_date IS NULL ORDER BY 1",
+    "check": {
+      "key_column": "product_code"
+    }
+  },
+  {
+    "id": "Q05",
+    "question": "As of 30 June 2026, what opportunity is implied by Islay Foods's subsidiaries, payment flows, wallet and recent events?",
+    "table_row": "What opportunity is implied by Client X's subsidiaries, flows, wallet and recent events?",
+    "best_technology": "Graph + analytics + LLM",
+    "experiment": 1,
+    "answer_type": "products",
+    "gold_sql": null,
+    "check": {
+      "expected_products": [
+        "DCM_BOND",
+        "FX_HEDGE",
+        "IRS",
+        "MA_ADVISORY",
+        "TRADE_FIN"
+      ],
+      "note": "Scored against the experiment-1 answer key; latent needs excluded."
+    }
+  },
+  {
+    "id": "Q06a",
+    "question": "How are Redfern Mobility and Lodestar Consumer Ltda. connected?",
+    "table_row": "How are Client A and Company B connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "path",
+    "gold_sql": null,
+    "check": {
+      "must_mention_any": [
+        "Ironbridge Motors GmbH"
+      ],
+      "connection_type": "supplier"
+    }
+  },
+  {
+    "id": "Q06b",
+    "question": "How are Kestrel Chemicals and Elmstead Retail LLC connected?",
+    "table_row": "How are Client A and Company B connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "path",
+    "gold_sql": null,
+    "check": {
+      "must_mention_any": [
+        "Emberly Chemicals S.A. de C.V.",
+        "Victor Umarov"
+      ],
+      "connection_type": "former_executive"
+    }
+  },
+  {
+    "id": "Q06c",
+    "question": "How are Yarrow Brands and Lumen Metals Co., Ltd. connected?",
+    "table_row": "How are Client A and Company B connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "path",
+    "gold_sql": null,
+    "check": {
+      "must_mention_any": [
+        "Hiroshi Yamamoto"
+      ],
+      "connection_type": "board_interlock"
+    }
+  },
+  {
+    "id": "Q06d",
+    "question": "How are Greyhaven Power and Kestrel Energy K.K. connected?",
+    "table_row": "How are Client A and Company B connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "path",
+    "gold_sql": null,
+    "check": {
+      "must_mention_any": [
+        "Greyhaven Power (Japan) K.K.",
+        "Greyhaven Power-Kestrel Joint Venture K.K."
+      ],
+      "connection_type": "joint_venture"
+    }
+  },
+  {
+    "id": "Q06e",
+    "question": "How are Zephyr Pharma and Wrenfield Shipping Ltda. connected?",
+    "table_row": "How are Client A and Company B connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "path",
+    "gold_sql": null,
+    "check": {
+      "must_mention_any": [
+        "Zephyr Pharma - minority stake in Wrenfield Shipping Ltda.",
+        "20%"
+      ],
+      "connection_type": "deal_counterparty"
+    }
+  },
+  {
+    "id": "Q07",
+    "question": "What similar deals have we executed for clients in the same industry as Zephyr Pharma?",
+    "table_row": "What similar deals have we executed for related clients?",
+    "best_technology": "GraphRAG",
+    "experiment": 3,
+    "answer_type": "set",
+    "gold_sql": "SELECT d.deal_name FROM deals.deal d JOIN crm.client_group g ON g.client_group_id = d.client_group_id JOIN crm.client_group me ON me.industry_code = g.industry_code WHERE me.group_name = 'Zephyr Pharma' AND g.client_group_id <> me.client_group_id AND d.outcome = 'Executed' ORDER BY d.announced_date DESC",
+    "check": {
+      "key_column": "deal_name"
+    }
+  },
+  {
+    "id": "Q08",
+    "question": "I am Tanvi Ortega. What changed across my portfolio in the 90 days to 30 June 2026 and what should I do?",
+    "table_row": "What changed across my portfolio and what should I do?",
+    "best_technology": "Graph + analytics + agent",
+    "experiment": 2,
+    "answer_type": "set",
+    "gold_sql": "SELECT e.headline FROM events.corporate_event e JOIN analytics.group_entity_hierarchy h ON h.legal_entity_id = e.legal_entity_id JOIN crm.coverage_assignment ca ON ca.client_group_id = h.client_group_id AND ca.end_date IS NULL JOIN crm.banker b ON b.banker_id = ca.banker_id WHERE b.banker_name = 'Tanvi Ortega' AND e.event_date > DATE '2026-06-30' - 90 ORDER BY e.event_date DESC",
+    "check": {
+      "key_column": "headline"
+    }
+  },
+  {
+    "id": "Q09",
+    "question": "List every legal entity in the Kestrel Chemicals group, including indirect subsidiaries and joint ventures it controls, with country.",
+    "table_row": null,
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "set",
+    "gold_sql": "SELECT e.legal_name, e.country_code FROM analytics.group_entity_hierarchy h JOIN crm.client_group g ON g.client_group_id = h.client_group_id JOIN crm.legal_entity e ON e.legal_entity_id = h.legal_entity_id WHERE g.group_name = 'Kestrel Chemicals' ORDER BY h.depth, e.legal_name",
+    "check": {
+      "key_column": "legal_name"
+    }
+  },
+  {
+    "id": "Q10",
+    "question": "Which operating subsidiaries of Kestrel Chemicals have no product with us?",
+    "table_row": null,
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "set",
+    "gold_sql": "SELECT e.legal_name FROM analytics.group_entity_hierarchy h JOIN crm.client_group g ON g.client_group_id = h.client_group_id JOIN crm.legal_entity e ON e.legal_entity_id = h.legal_entity_id WHERE g.group_name = 'Kestrel Chemicals' AND e.entity_role = 'Operating Subsidiary' AND NOT EXISTS (SELECT 1 FROM products.product_holding ph WHERE ph.legal_entity_id = e.legal_entity_id AND ph.end_date IS NULL) ORDER BY 1",
+    "check": {
+      "key_column": "legal_name"
+    }
+  },
+  {
+    "id": "Q11",
+    "question": "Which of our bankers has met the current CFO of Elmstead Retail LLC, and in what capacity?",
+    "table_row": null,
+    "best_technology": "Graph",
+    "experiment": 3,
+    "answer_type": "set",
+    "gold_sql": "SELECT DISTINCT b.banker_name FROM crm.contact_role cur JOIN crm.legal_entity e ON e.legal_entity_id = cur.legal_entity_id JOIN crm.call_report cr ON cr.contact_id = cur.contact_id JOIN crm.banker b ON b.banker_id = cr.banker_id WHERE e.legal_name = 'Elmstead Retail LLC' AND cur.job_title = 'Chief Financial Officer' AND cur.end_date IS NULL",
+    "check": {
+      "key_column": "banker_name"
+    }
+  },
+  {
+    "id": "Q12",
+    "question": "Which client groups have a bond maturing in the 12 months after 30 June 2026 where we were not bookrunner and our FY2025 Capital Markets wallet share is below 10%?",
+    "table_row": null,
+    "best_technology": "Graph + analytics",
+    "experiment": 1,
+    "answer_type": "set",
+    "gold_sql": "SELECT DISTINCT g.group_name FROM wallet.debt_instrument d JOIN analytics.group_entity_hierarchy h ON h.legal_entity_id = d.legal_entity_id JOIN crm.client_group g ON g.client_group_id = h.client_group_id JOIN wallet.wallet_estimate w ON w.client_group_id = g.client_group_id AND w.fiscal_year = 2025 AND w.product_family = 'Capital Markets' WHERE d.instrument_type = 'Bond' AND d.our_role <> 'Bookrunner' AND d.maturity_date BETWEEN DATE '2026-06-30' AND DATE '2026-06-30' + 365 AND w.our_revenue_usd / NULLIF(w.estimated_wallet_usd, 0) < 0.10 ORDER BY 1",
+    "check": {
+      "key_column": "group_name"
+    }
+  }
+]

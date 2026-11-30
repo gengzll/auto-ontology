@@ -1,0 +1,137 @@
+[
+  {
+    "client_group": "Redfern Mobility",
+    "company": "Lodestar Consumer Ltda.",
+    "planted": "Ironbridge Motors GmbH (a subsidiary of Redfern Mobility) pays Lodestar Consumer Ltda. as a major supplier",
+    "hops": 4,
+    "graph_path": "Redfern Mobility Corporation -> [owns 100.00%] Redfern Mobility EMEA Holdings B.V. -> [owns 100.00%] Redfern Mobility (Germany) GmbH -> [owns 100.00%] Ironbridge Motors GmbH -> [pays supplier USD 37m/yr] Lodestar Consumer Ltda.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Kestrel Chemicals",
+    "company": "Elmstead Retail LLC",
+    "planted": "Victor Umarov was CFO of Emberly Chemicals S.A. de C.V. (Kestrel Chemicals group) until 2024 and is now CFO of Elmstead Retail LLC",
+    "hops": 4,
+    "graph_path": "Kestrel Chemicals Group plc -> [owns 100.00%] Kestrel Chemicals Americas Holdings Inc. -> [owns 80.00%] Emberly Chemicals S.A. de C.V. -> [Chief Financial Officer (former)] Victor Umarov -> [Chief Financial Officer] Elmstead Retail LLC",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Yarrow Brands",
+    "company": "Lumen Metals Co., Ltd.",
+    "planted": "Hiroshi Yamamoto sits on the boards of Yarrow Brands AG and Lumen Metals Co., Ltd.",
+    "hops": 2,
+    "graph_path": "Yarrow Brands AG -> [Independent Non-Executive Director] Hiroshi Yamamoto -> [Non-Executive Chair] Lumen Metals Co., Ltd.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Greyhaven Power",
+    "company": "Kestrel Energy K.K.",
+    "planted": "Greyhaven Power (Japan) K.K. and Kestrel Energy K.K. each own 50% of Greyhaven Power-Kestrel Joint Venture K.K.",
+    "hops": 4,
+    "graph_path": "Greyhaven Power SA -> [owns 100.00%] Greyhaven Power APAC Holdings Pte. Ltd. -> [owns 100.00%] Greyhaven Power (Japan) K.K. -> [owns 50.00%] Greyhaven Power-Kestrel Joint Venture K.K. -> [owns 50.00%] Kestrel Energy K.K.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Zephyr Pharma",
+    "company": "Wrenfield Shipping Ltda.",
+    "planted": "We advised Zephyr Pharma on buying a 20% stake in Wrenfield Shipping Ltda. in 2023",
+    "hops": 1,
+    "graph_path": "Zephyr Pharma N.V. -> [owns 20.00%] Wrenfield Shipping Ltda.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": true
+  },
+  {
+    "client_group": "Falconridge Engineering",
+    "company": "Foxley Agri SAS",
+    "planted": "Newhaven Industries Co., Ltd. (a subsidiary of Falconridge Engineering) pays Foxley Agri SAS as a major supplier",
+    "hops": 4,
+    "graph_path": "Falconridge Engineering Holdings Ltd -> [owns 100.00%] Falconridge Engineering APAC Holdings Pte. Ltd. -> [owns 100.00%] Falconridge Engineering (China) Co., Ltd. -> [owns 100.00%] Newhaven Industries Co., Ltd. -> [pays supplier USD 36m/yr] Foxley Agri SAS",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Cobalt Freight",
+    "company": "Yarrow Motors Private Limited",
+    "planted": "Dmitri Lindqvist was CFO of Cobalt Freight (Australia) Pty Ltd (Cobalt Freight group) until 2024 and is now CFO of Yarrow Motors Private Limited",
+    "hops": 4,
+    "graph_path": "Cobalt Freight Corporation -> [owns 100.00%] Cobalt Freight APAC Holdings Pte. Ltd. -> [owns 100.00%] Cobalt Freight (Australia) Pty Ltd -> [Chief Financial Officer (former)] Dmitri Lindqvist -> [Chief Financial Officer] Yarrow Motors Private Limited",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Kingsmere Retail",
+    "company": "Saltire Nutrition Limited",
+    "planted": "Noor Fischer sits on the boards of Kingsmere Retail Limited and Saltire Nutrition Limited",
+    "hops": 2,
+    "graph_path": "Kingsmere Retail Limited -> [Independent Non-Executive Director] Noor Fischer -> [Non-Executive Chair] Saltire Nutrition Limited",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Lodestar Technologies",
+    "company": "Verity Machinery S.A. de C.V.",
+    "planted": "Penrose Electronics Co., Ltd. and Verity Machinery S.A. de C.V. each own 50% of Lodestar Technologies-Verity Joint Venture Co., Ltd.",
+    "hops": 5,
+    "graph_path": "Lodestar Technologies Corp. -> [owns 100.00%] Lodestar Technologies APAC Holdings Pte. Ltd. -> [owns 100.00%] Lodestar Technologies (China) Co., Ltd. -> [owns 100.00%] Penrose Electronics Co., Ltd. -> [owns 50.00%] Lodestar Technologies-Verity Joint Venture Co., Ltd. -> [owns 50.00%] Verity Machinery S.A. de C.V.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Islay Foods",
+    "company": "Emberly Agri Co., Ltd.",
+    "planted": "We advised Islay Foods on buying a 20% stake in Emberly Agri Co., Ltd. in 2023",
+    "hops": 1,
+    "graph_path": "Islay Foods Holdings Limited -> [owns 20.00%] Emberly Agri Co., Ltd.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": true
+  },
+  {
+    "client_group": "Jadestone Resources",
+    "company": "Orrell Life Sciences B.V.",
+    "planted": "Castellan Metals Inc. (a subsidiary of Jadestone Resources) pays Orrell Life Sciences B.V. as a major supplier",
+    "hops": 4,
+    "graph_path": "Jadestone Resources Corporation -> [owns 100.00%] Jadestone Resources Americas Holdings Inc. -> [owns 100.00%] Jadestone Resources (United States) Inc. -> [owns 51.00%] Castellan Metals Inc. -> [pays supplier USD 36m/yr] Orrell Life Sciences B.V.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Saltire Automotive",
+    "company": "Emberly Life Sciences K.K.",
+    "planted": "Amelia Engel was CFO of Saltire Automotive (Mexico) S.A. de C.V. (Saltire Automotive group) until 2024 and is now CFO of Emberly Life Sciences K.K.",
+    "hops": 4,
+    "graph_path": "Saltire Automotive Group plc -> [owns 100.00%] Saltire Automotive Americas Holdings Inc. -> [owns 100.00%] Saltire Automotive (Mexico) S.A. de C.V. -> [Chief Financial Officer (former)] Amelia Engel -> [Chief Financial Officer] Emberly Life Sciences K.K.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Upland Chemicals",
+    "company": "Islay Freight Ltd",
+    "planted": "Oscar Okafor sits on the boards of Upland Chemicals AG and Islay Freight Ltd",
+    "hops": 2,
+    "graph_path": "Upland Chemicals AG -> [Independent Non-Executive Director] Oscar Okafor -> [Non-Executive Chair] Islay Freight Ltd",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Fairhaven Consumer",
+    "company": "Penrose Logistics Co., Ltd.",
+    "planted": "Driftwood Home Products Pte. Ltd. and Penrose Logistics Co., Ltd. each own 50% of Fairhaven Consumer-Penrose Joint Venture Pte. Ltd.",
+    "hops": 5,
+    "graph_path": "Fairhaven Consumer SA -> [owns 100.00%] Fairhaven Consumer APAC Holdings Pte. Ltd. -> [owns 75.00%] Borealis Brands Pte. Ltd. -> [owns 60.00%] Driftwood Home Products Pte. Ltd. -> [owns 50.00%] Fairhaven Consumer-Penrose Joint Venture Pte. Ltd. -> [owns 50.00%] Penrose Logistics Co., Ltd.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": false
+  },
+  {
+    "client_group": "Axton Energy",
+    "company": "Vantor Medical Ltda.",
+    "planted": "We advised Axton Energy on buying a 20% stake in Vantor Medical Ltda. in 2023",
+    "hops": 1,
+    "graph_path": "Axton Energy N.V. -> [owns 20.00%] Vantor Medical Ltda.",
+    "graph_found_planted_link": true,
+    "direct_lookup_found": true
+  }
+]

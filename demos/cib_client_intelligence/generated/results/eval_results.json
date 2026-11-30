@@ -1,0 +1,328 @@
+[
+  {
+    "id": "Q01",
+    "question": "Find the latest call report for Redfern Mobility.",
+    "best_technology": "Search / vector RAG",
+    "experiment": null,
+    "gold_columns": [
+      "meeting_date",
+      "subject",
+      "notes"
+    ],
+    "gold_rows": [
+      [
+        "2026-05-20",
+        "Credit facility check-in",
+        "Discussed RCF utilisation and covenant headroom; no issues raised."
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Summarise this credit paper.",
+    "best_technology": "LLM + RAG",
+    "experiment": null,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q03",
+    "question": "What was Glenmore Nutrition's revenue in fiscal year 2025?",
+    "best_technology": "SQL / semantic layer",
+    "experiment": null,
+    "gold_columns": [
+      "revenue_usd"
+    ],
+    "gold_rows": [
+      [
+        9412181053.93
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What products does Redfern Mobility have with us, across all of its legal entities including indirect subsidiaries?",
+    "best_technology": "SQL / graph",
+    "experiment": 3,
+    "gold_columns": [
+      "product_code"
+    ],
+    "gold_rows": [
+      [
+        "CASH_MGMT"
+      ],
+      [
+        "FX_SPOT"
+      ],
+      [
+        "RCF"
+      ],
+      [
+        "TRADE_FIN"
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "As of 30 June 2026, what opportunity is implied by Islay Foods's subsidiaries, payment flows, wallet and recent events?",
+    "best_technology": "Graph + analytics + LLM",
+    "experiment": 1,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q06a",
+    "question": "How are Redfern Mobility and Lodestar Consumer Ltda. connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q06b",
+    "question": "How are Kestrel Chemicals and Elmstead Retail LLC connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q06c",
+    "question": "How are Yarrow Brands and Lumen Metals Co., Ltd. connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q06d",
+    "question": "How are Greyhaven Power and Kestrel Energy K.K. connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q06e",
+    "question": "How are Zephyr Pharma and Wrenfield Shipping Ltda. connected?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [],
+    "gold_rows": []
+  },
+  {
+    "id": "Q07",
+    "question": "What similar deals have we executed for clients in the same industry as Zephyr Pharma?",
+    "best_technology": "GraphRAG",
+    "experiment": 3,
+    "gold_columns": [
+      "deal_name"
+    ],
+    "gold_rows": [
+      [
+        "Estuary Pharma - M&A Advisory (divestiture)"
+      ],
+      [
+        "Lodestar Medical - M&A Advisory (divestiture)"
+      ],
+      [
+        "Estuary Pharma - M&A Advisory 2023"
+      ],
+      [
+        "Estuary Pharma - Syndicated Term Loan 2022"
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "I am Tanvi Ortega. What changed across my portfolio in the 90 days to 30 June 2026 and what should I do?",
+    "best_technology": "Graph + analytics + agent",
+    "experiment": 2,
+    "gold_columns": [
+      "headline"
+    ],
+    "gold_rows": [
+      [
+        "Upland Chemicals said to be exploring acquisition of Fairhaven Resources Inc."
+      ],
+      [
+        "Redfern Mobility opens manufacturing subsidiary in China"
+      ],
+      [
+        "Redfern Mobility said to be exploring acquisition of Everhart Technologies Ltda."
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "List every legal entity in the Kestrel Chemicals group, including indirect subsidiaries and joint ventures it controls, with country.",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [
+      "legal_name",
+      "country_code"
+    ],
+    "gold_rows": [
+      [
+        "Kestrel Chemicals Group plc",
+        "GB"
+      ],
+      [
+        "Kestrel Chemicals APAC Holdings Pte. Ltd.",
+        "SG"
+      ],
+      [
+        "Kestrel Chemicals Americas Holdings Inc.",
+        "US"
+      ],
+      [
+        "Kestrel Chemicals EMEA Holdings B.V.",
+        "NL"
+      ],
+      [
+        "Kestrel Chemicals Finance S.a r.l.",
+        "LU"
+      ],
+      [
+        "Brightwater Materials LLC",
+        "AE"
+      ],
+      [
+        "Emberly Chemicals S.A. de C.V.",
+        "MX"
+      ],
+      [
+        "Jadestone Polymers Pty Ltd",
+        "AU"
+      ],
+      [
+        "Kestrel Chemicals (Brazil) Ltda.",
+        "BR"
+      ],
+      [
+        "Kestrel Chemicals (Brazil) Manufacturing Ltda.",
+        "BR"
+      ],
+      [
+        "Kestrel Chemicals (Canada) Inc.",
+        "CA"
+      ],
+      [
+        "Kestrel Chemicals (Poland) Sp. z o.o.",
+        "PL"
+      ],
+      [
+        "Kestrel Chemicals (United Kingdom) Ltd",
+        "GB"
+      ],
+      [
+        "Kestrel Chemicals (Vietnam) Co., Ltd.",
+        "VN"
+      ],
+      [
+        "Rookwood Polymers Private Limited",
+        "IN"
+      ],
+      [
+        "Fennmoor Chemicals Private Limited",
+        "IN"
+      ],
+      [
+        "Foxley Chemicals S.A. de C.V.",
+        "MX"
+      ],
+      [
+        "Galloway Chemicals Inc.",
+        "CA"
+      ],
+      [
+        "Penrose Materials Co., Ltd.",
+        "VN"
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "Which operating subsidiaries of Kestrel Chemicals have no product with us?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [
+      "legal_name"
+    ],
+    "gold_rows": [
+      [
+        "Kestrel Chemicals (Brazil) Manufacturing Ltda."
+      ],
+      [
+        "Kestrel Chemicals (United Kingdom) Ltd"
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Which of our bankers has met the current CFO of Elmstead Retail LLC, and in what capacity?",
+    "best_technology": "Graph",
+    "experiment": 3,
+    "gold_columns": [
+      "banker_name"
+    ],
+    "gold_rows": [
+      [
+        "Leila Hoffmann"
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Which client groups have a bond maturing in the 12 months after 30 June 2026 where we were not bookrunner and our FY2025 Capital Markets wallet share is below 10%?",
+    "best_technology": "Graph + analytics",
+    "experiment": 1,
+    "gold_columns": [
+      "group_name"
+    ],
+    "gold_rows": [
+      [
+        "Axton Energy"
+      ],
+      [
+        "Corrigan Industries"
+      ],
+      [
+        "Estuary Pharma"
+      ],
+      [
+        "Fairhaven Consumer"
+      ],
+      [
+        "Falconridge Engineering"
+      ],
+      [
+        "Ironbridge Systems"
+      ],
+      [
+        "Kestrel Chemicals"
+      ],
+      [
+        "Lodestar Medical"
+      ],
+      [
+        "Pemberton Chemicals"
+      ],
+      [
+        "Sablewood Commerce"
+      ],
+      [
+        "Saltire Automotive"
+      ],
+      [
+        "Upland Chemicals"
+      ],
+      [
+        "Yarrow Brands"
+      ],
+      [
+        "Zephyr Pharma"
+      ]
+    ]
+  }
+]

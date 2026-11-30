@@ -1,0 +1,70 @@
+{
+  "experiment_1": {
+    "true_needs": 58,
+    "observable_true_needs": 55,
+    "methods": {
+      "A. current pipeline": {
+        "predicted": 47,
+        "true_positives": 25,
+        "precision": 0.532,
+        "recall": 0.431,
+        "f1": 0.476
+      },
+      "B. silo product-gap model": {
+        "predicted": 57,
+        "true_positives": 17,
+        "precision": 0.298,
+        "recall": 0.293,
+        "f1": 0.296
+      },
+      "C. graph (structured signals)": {
+        "predicted": 64,
+        "true_positives": 45,
+        "precision": 0.703,
+        "recall": 0.776,
+        "f1": 0.738
+      },
+      "D. graph + call-report intent": {
+        "predicted": 64,
+        "true_positives": 48,
+        "precision": 0.75,
+        "recall": 0.828,
+        "f1": 0.787
+      }
+    },
+    "new_vs_pipeline": 26
+  },
+  "experiment_2": {
+    "events": 40,
+    "materialised_opportunities": 69,
+    "methods": {
+      "A. static event playbook": {
+        "predicted": 135,
+        "true_positives": 69,
+        "precision": 0.511,
+        "recall": 1.0,
+        "f1": 0.676
+      },
+      "B. graph context (point-in-time)": {
+        "predicted": 88,
+        "true_positives": 63,
+        "precision": 0.716,
+        "recall": 0.913,
+        "f1": 0.803
+      }
+    },
+    "executed_deals_in_db": 59
+  },
+  "experiment_3": {
+    "pairs": 15,
+    "methods": {
+      "A. direct relationships of the parent entity": {
+        "found": 3
+      },
+      "B. graph shortest path": {
+        "found": 15
+      }
+    },
+    "avg_hops": 3.13
+  }
+}
